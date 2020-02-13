@@ -1,4 +1,3 @@
-# OCR API 구축 가이드
 ## OCR API 도메인 정보
 ![0](https://user-images.githubusercontent.com/26130663/74449539-0acb3b80-4ec0-11ea-9700-d6c8fa9e748f.png)
 
