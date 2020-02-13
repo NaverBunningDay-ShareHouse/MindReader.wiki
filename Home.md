@@ -9,3 +9,11 @@
 #### v0.1.0 
 
 - 
+
+
+
+### WIKI Deploy Command
+
+```npm
+git add --all && git commit -m "wiki write" && git push origin master
+```
