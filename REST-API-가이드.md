@@ -1,4 +1,5 @@
 ## domain url 상위 length 갯수 가져오는 api
+- url : 49.50.166.165:8000/list
 - method : GET
 - parameter : length(int) -default 30
 - return : 
@@ -38,6 +39,7 @@
 ```
 
 ## domain url 추가하거나 update 하는 api
+- url : 49.50.166.165:8000/domain
 - method : POST
 - body : domainUrl : String 
 
