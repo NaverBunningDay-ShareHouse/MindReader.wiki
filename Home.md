@@ -4,14 +4,6 @@
 
 - 
 
-### Develop history
-
-#### v0.1.0 
-
-- 
-
-
-
 ### WIKI Deploy Command
 
 ```npm
